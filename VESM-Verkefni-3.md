@@ -10,3 +10,5 @@
 ### iv. Hvað er hægt að birta marga stafi í LCD1602?
 
 ### v. Ahverju þarf að stýra LCD1602 með nokkrum pinnum (4 eða 8) á sama tíma? útskýrðu!
+
+## 3.2 DC motor og Transistors (5%)
