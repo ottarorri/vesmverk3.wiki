@@ -11,6 +11,7 @@ RS pinninn gerir notanda kleift að velja stafstillinguna á LCD'inu.
 ### iii. Afhverju þarf að tengja RW pinna í jörð ef við erum ekki að nota hann?
 
 ### iv. Hvað er hægt að birta marga stafi í LCD1602?
+Það er hægt að birta 1602 stafi í LCD1602.
 
 ### v. Ahverju þarf að stýra LCD1602 með nokkrum pinnum (4 eða 8) á sama tíma? útskýrðu!
 
