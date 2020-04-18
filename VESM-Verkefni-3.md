@@ -6,6 +6,7 @@ LCD getur bara birt stafi. Ef við viljum birta sérstaka stafi eða myndir getu
 
 
 ### ii. Hvað gerir RS pinninn á LCD?
+RS pinninn gerir notanda kleift að velja stafstillinguna á LCD'inu.
 
 ### iii. Afhverju þarf að tengja RW pinna í jörð ef við erum ekki að nota hann?
 
