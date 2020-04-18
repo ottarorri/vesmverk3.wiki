@@ -1,6 +1,8 @@
 ## 3.1 LCD (5%)
 
 ### i. Hver er helsti munurinn á Character LCDs og Graphical LCDs?
+LCD getur bara birt stafi. Ef við viljum birta sérstaka stafi eða myndir getum við ekki notað LCD. Við verðum að nota Graphic LCD.
+
 
 
 ### ii. Hvað gerir RS pinninn á LCD?
