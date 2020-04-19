@@ -16,4 +16,15 @@ RS pinninn gerir notanda kleift að velja stafstillinguna á LCD'inu.
 ### v. Ahverju þarf að stýra LCD1602 með nokkrum pinnum (4 eða 8) á sama tíma? útskýrðu!
 
 ## 3.2 DC motor og Transistors (5%)
-i. Hvernig er skrefmótor (e. stepper motor) ólíkur hefðbundnum DC mótor?
+
+### i. Hvernig er skrefmótor (e. stepper motor) ólíkur hefðbundnum DC mótor?
+
+### ii. Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
+
+### iii. Hvernig er hægt að stjórna í hvora áttina DC mótor snýst?
+
+### iv. Hvað gerir transistor?
+
+### v. Hver er munurinn á NPN og PNP transistorum?
+
+## 3.3 DC motor og H-Bridge (5%)
