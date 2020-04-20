@@ -18,6 +18,7 @@ RS pinninn gerir notanda kleift að velja stafstillinguna á LCD'inu.
 ## 3.2 DC motor og Transistors (5%)
 
 ### i. Hvernig er skrefmótor (e. stepper motor) ólíkur hefðbundnum DC mótor?
+tengingin og vafningin virkar öðruvísi og ekki eins. Í staðinn fyrir að snúa endanlaust sníst hann í litlum skrefum sem gerir hann miklu nákvæmari í snúningum.
 
 ### ii. Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
 
@@ -27,4 +28,14 @@ RS pinninn gerir notanda kleift að velja stafstillinguna á LCD'inu.
 
 ### v. Hver er munurinn á NPN og PNP transistorum?
 
+
+
+### i. Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
+
+ii. Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
+
+
 ## 3.3 DC motor og H-Bridge (5%)
+i. Hvað er hægt að gera með L293D?
+ii.
+iii. 
