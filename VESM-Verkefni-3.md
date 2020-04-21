@@ -21,8 +21,10 @@ RS pinninn gerir notanda kleift að velja stafstillinguna á LCD'inu.
 tengingin og vafningin virkar öðruvísi og ekki eins. Í staðinn fyrir að snúa endanlaust sníst hann í litlum skrefum sem gerir hann miklu nákvæmari í snúningum.
 
 ### ii. Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
+Til þess að hann geti verið virktur getur verið notað til dæmis arduino og hann er með gír mótora. Oftast eru servo mótorar með afmarkaðan snúning.
 
 ### iii. Hvernig er hægt að stjórna í hvora áttina DC mótor snýst?
+Maður þarf að víxla tenginguni til að láta hann fara í hina áttina.
 
 ### iv. Hvað gerir transistor?
 
