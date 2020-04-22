@@ -38,6 +38,12 @@ Maður þarf að víxla tenginguni til að láta hann fara í hina áttina.
 
 
 ## 3.3 DC motor og H-Bridge (5%)
-i. Hvað er hægt að gera með L293D?
-ii.
-iii. 
+### i. Hvað er hægt að gera með L293D?
+### ii. Hver er munurinn á L293 or L293D?
+### iii. Í lesson 15 er eftirfarandi kóðabútur, útskýrðu hann útfrá H-Bridge
+void setMotor(int speed, boolean reverse)
+{
+  analogWrite(enablePin, speed);
+  digitalWrite(in1Pin, ! reverse);
+  digitalWrite(in2Pin, reverse);
+}
