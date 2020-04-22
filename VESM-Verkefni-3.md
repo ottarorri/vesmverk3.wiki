@@ -34,7 +34,7 @@ Maður þarf að víxla tenginguni til að láta hann fara í hina áttina.
 
 ### i. Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
 
-ii. Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
+### ii. Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
 
 
 ## 3.3 DC motor og H-Bridge (5%)
