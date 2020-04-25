@@ -43,12 +43,15 @@ hraðastýring virkar á púlsbreidd mótunar með því að keyra mótorinn me�
 Þegar þú slekkur á vélinni færðu neikvæða spennu sem getur skemmt Arduino eða transistorinn. Díóðinn ver gegn þessu með því að stytta slíka öfugstraum frá mótornum. Þegar þú slekkur á vélinni færðu neikvæða spennu sem getur skemmt Arduino eða transistorinn. Díóðinn verndar gegn þessu með því að stytta slíkan öfugan straum frá mótornum.
 
 ## 3.3 DC motor og H-Bridge (5%)
+
+
 ### i. Hvað er hægt að gera með L293D?
+L293D er 16 pinna Motor Driver IC sem getur stjórnað mengi tveggja DC mótora samtímis í hvaða átt sem er.
+
 ### ii. Hver er munurinn á L293 or L293D?
+Helsti munurinn á L293 og L293D er, D í L293D gefur til kynna (Output Clamp Diodes) sem þýðir að við þurfum ekki að bæta við neinum ytri íhlutum. En ef þú ert að nota L293 verður að bæta við utanaðkomandi díóða. Þessi díóða er notuð við Inductive Transient Suppression
+
 ### iii. Í lesson 15 er eftirfarandi kóðabútur, útskýrðu hann útfrá H-Bridge
-void setMotor(int speed, boolean reverse)
-{
-  analogWrite(enablePin, speed);
-  digitalWrite(in1Pin, ! reverse);
-  digitalWrite(in2Pin, reverse);
-}
+
+Í fyrsta lagi er hraðinn stilltur með því að nota analogWrite til að virkja pinnann. Kveikjupinna L293 kveikir eða slökktir aðeins á mótornum, óháð því hvað in1 og in2 pinnar L293 eru stilltir á.
+
