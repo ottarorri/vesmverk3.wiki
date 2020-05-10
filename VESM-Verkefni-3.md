@@ -61,7 +61,9 @@ hraðastýring virkar á púlsbreidd mótunar með því að keyra mótorinn me�
 ## 3.3 DC motor og H-Bridge (5%)
 
 ## 1. Fylgdu Lesson 15. DC Motor Reversing og settu hann upp í:
-i. TinkerCad: 
+i. TinkerCad: [Tinkercad Verkefni](https://www.tinkercad.com/things/iGOv6aFskfQ-super-wluff-stantia/editel?tenant=circuits?sharecode=k8rx7XywqljWhoyCISJL2mzWW7NSKjdki_XTyu8F2kQ)
+
+
 ii. Á ekki alla partana til að klára verkefnið :(
 
 ## 2. Lestu þér til um L293D H-Bridge og svaraðu eftirfarandi spurningum:
