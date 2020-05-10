@@ -15,6 +15,20 @@ við verðum að skilgreina pinna tengingarnar fyrir sex pinnana, Þessi aðger�
 ### v. Ahverju þarf að stýra LCD1602 með nokkrum pinnum (4 eða 8) á sama tíma? útskýrðu!
 Það er fljótlegra að nota 8 bita mode þar sem það tekur helmingi lengri tíma að nota 4 bita mode, vegna þess að í 8-bita mode-i skrifarðu datað í einu. Samt sem áður, í 4-bita mode-i þarftu að skipta bæti í 2 fats, færa einn þeirra 4 bita til hægri og framkvæma 2 skrifaðgerðir.
 
+### 2. breyttu kóðanum þannig að hann birtir nafnið þitt í línu 1 og settu dagsetningu í línu 2.
+
+`#include <LiquidCrystal.h> LiquidCrystal lcd(12, 11, 5, 4, 3, 2); void setup() { lcd.begin(16, 2);`
+
+``lcd.clear();``
+`}`
+
+`void loop() {`
+
+``lcd.print(" Óttar Orri");``
+
+``lcd.setCursor(0, 1);``
+
+``lcd.print(" 10/5/2020");``
 
 
 ## 3.2 DC motor og Transistors (5%)
@@ -34,16 +48,23 @@ Hann getur virkað annað hvort sem magnari eða rofi.
 ### v. Hver er munurinn á NPN og PNP transistorum?
 NPN transistor kveiknar þegar straumur flæðir á base-inu. Í þessum transistor rennur straumurinn frá (C) til sendisins (E).
 
+## 2. Fylgdu Lesson 13. DC Motors og settu hann upp í TinkerCad. 
+
 ### i. Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
 
 hraðastýring virkar á púlsbreidd mótunar með því að keyra mótorinn með röð af „ON-OFF“ púlsa og breyta vinnuskipti, brot tímans sem framleiðsla spenna er „ON“ samanborið við þegar það er “OFF” “, Á púlsunum meðan tíðnin er stöðug.
 
-### ii. Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
+### ii. Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors
 
 Þegar þú slekkur á vélinni færðu neikvæða spennu sem getur skemmt Arduino eða transistorinn. Díóðinn ver gegn þessu með því að stytta slíka öfugstraum frá mótornum. Þegar þú slekkur á vélinni færðu neikvæða spennu sem getur skemmt Arduino eða transistorinn. Díóðinn verndar gegn þessu með því að stytta slíkan öfugan straum frá mótornum.
 
 ## 3.3 DC motor og H-Bridge (5%)
 
+## 1. Fylgdu Lesson 15. DC Motor Reversing og settu hann upp í:
+i. TinkerCad: 
+ii. Á ekki alla partana til að klára verkefnið :(
+
+## 2. Lestu þér til um L293D H-Bridge og svaraðu eftirfarandi spurningum:
 
 ### i. Hvað er hægt að gera með L293D?
 L293D er 16 pinna Motor Driver IC sem getur stjórnað mengi tveggja DC mótora samtímis í hvaða átt sem er.
@@ -53,5 +74,5 @@ Helsti munurinn á L293 og L293D er, D í L293D gefur til kynna (Output Clamp Di
 
 ### iii. Í lesson 15 er eftirfarandi kóðabútur, útskýrðu hann útfrá H-Bridge
 
-Í fyrsta lagi er hraðinn stilltur með því að nota analogWrite til að virkja pinnann. Kveikjupinna L293 kveikir eða slökktir aðeins á mótornum, óháð því hvað in1 og in2 pinnar L293 eru stilltir á.
+Í fyrsta lagi er hraðinn stilltur með því að nota analogWrite til að virkja pinnann. Kveikju pinna L293 kveikir eða slökktir aðeins á mótornum, óháð því hvað in1 og in2 pinnar L293 eru stilltir á.
 
